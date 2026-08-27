@@ -1,0 +1,772 @@
+*{margin:0;padding:0;box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+    font-family:"Segoe UI",Arial,sans-serif;
+    color:#4b1d24;
+    background:linear-gradient(135deg,#fff8ef 0%,#fff0e5 48%,#fff8dc 100%);
+    min-height:100vh
+}
+
+.navbar{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    width:100%;
+    padding:14px 5%;
+    background:rgba(255,255,255,.95);
+    backdrop-filter:blur(12px);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:18px;
+    box-shadow:0 4px 20px rgba(122,27,27,.14);
+    border-bottom:2px solid #f3c34b
+}
+
+.logo{
+    text-decoration:none;
+    font-size:22px;
+    font-weight:900;
+    color:#a81725;
+    white-space:nowrap
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:6px;
+    flex-wrap:wrap
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#7a1b1b;
+    font-weight:800;
+    padding:9px 12px;
+    border-radius:20px;
+    transition:.25s
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+    background:#fff0b8;
+    color:#b21f2d
+}
+
+.music-btn,
+.main-btn,
+.secondary-btn{
+    border:none;
+    cursor:pointer;
+    text-decoration:none;
+    display:inline-block;
+    font-weight:800;
+    border-radius:999px;
+    transition:.25s
+}
+
+.music-btn{
+    padding:10px 15px;
+    color:#fff;
+    background:linear-gradient(45deg,#b51224,#d99a00)
+}
+
+.main-btn{
+    padding:14px 24px;
+    color:#fff;
+    background:linear-gradient(45deg,#b51224,#d99a00);
+    box-shadow:0 10px 25px rgba(169,30,35,.22);
+    margin:10px 5px
+}
+
+.secondary-btn{
+    padding:12px 20px;
+    color:#9b1c27;
+    background:#fff;
+    border:2px solid #e0ad29;
+    margin:10px 5px
+}
+
+.main-btn:hover,
+.secondary-btn:hover,
+.music-btn:hover{
+    transform:translateY(-3px) scale(1.03)
+}
+
+.hero{
+    position:relative;
+    min-height:92vh;
+    padding:65px 20px 85px;
+    overflow:hidden;
+    text-align:center;
+    display:flex;
+    justify-content:center;
+    align-items:center
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    width:min(980px,100%)
+}
+
+.eyebrow{
+    letter-spacing:3px;
+    color:#b21f2d;
+    font-weight:900;
+    margin-bottom:14px;
+    font-size:14px
+}
+
+.hero h1,
+.page-title h1,
+.surprise-container h1{
+    font-size:clamp(42px,8vw,82px);
+    line-height:1.05;
+    margin-bottom:15px;
+    color:#a81725
+}
+
+.hero h1 span{
+    color:#d49b00
+}
+
+.heart-line{
+    color:#c62828;
+    font-size:20px;
+    margin-bottom:28px
+}
+
+.hero-photo-wrap{
+    width:min(720px,94%);
+    margin:0 auto 30px;
+    padding:9px;
+    background:#fff;
+    border:3px solid #e2b32e;
+    border-radius:30px;
+    box-shadow:0 25px 60px rgba(122,27,27,.18)
+}
+
+.main-photo{
+    display:block;
+    width:100%;
+    max-height:610px;
+    object-fit:cover;
+    border-radius:22px
+}
+
+.hero h2{
+    font-size:clamp(28px,5vw,42px);
+    margin-bottom:15px;
+    color:#8f1d27
+}
+
+.message{
+    max-width:760px;
+    margin:8px auto;
+    font-size:18px;
+    line-height:1.8
+}
+
+.rakhi-section{
+    padding:85px 20px;
+    text-align:center;
+    background:rgba(255,255,255,.5);
+    border-top:1px solid #efd36d;
+    border-bottom:1px solid #efd36d
+}
+
+.section-title{
+    font-size:clamp(32px,5vw,52px);
+    color:#a81725;
+    margin-bottom:8px
+}
+
+.section-subtitle{
+    font-size:18px;
+    margin-bottom:28px
+}
+
+.rakhi-card{
+    width:min(1050px,94%);
+    margin:30px auto;
+    padding:25px;
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    gap:35px;
+    align-items:center;
+    background:rgba(255,255,255,.95);
+    border:2px solid #e2b32e;
+    border-radius:30px;
+    box-shadow:0 20px 50px rgba(122,27,27,.14);
+    text-align:left
+}
+
+.rakhi-photo{
+    display:block;
+    width:100%;
+    border-radius:20px;
+    border:3px solid #f1c94b
+}
+
+.rakhi-info{
+    padding:15px
+}
+
+.rakhi-info h3{
+    font-size:32px;
+    color:#a81725;
+    margin-bottom:14px
+}
+
+.rakhi-info p{
+    font-size:18px;
+    line-height:1.7
+}
+
+.rakhi-done{
+    min-height:30px;
+    color:#b21f2d;
+    font-weight:900
+}
+
+.quick-links{
+    width:min(1100px,92%);
+    margin:70px auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px
+}
+
+.quick-card{
+    text-align:center;
+    background:#fff;
+    padding:30px 22px;
+    border:2px solid #efd36d;
+    border-radius:24px;
+    box-shadow:0 12px 30px rgba(122,27,27,.10)
+}
+
+.quick-card span{
+    font-size:48px
+}
+
+.quick-card h3{
+    color:#a81725;
+    font-size:25px;
+    margin:10px
+}
+
+.quick-card p{
+    line-height:1.6
+}
+
+.page-main{
+    padding-bottom:80px
+}
+
+.page-title{
+    text-align:center;
+    padding:80px 20px 40px
+}
+
+.page-title p:not(.eyebrow){
+    font-size:19px;
+    color:#6f3030
+}
+
+.bond-layout{
+    width:min(1050px,92%);
+    margin:20px auto 70px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:35px;
+    align-items:center
+}
+
+.bond-photo-card{
+    background:#fff;
+    padding:14px;
+    border:3px solid #e2b32e;
+    border-radius:28px;
+    box-shadow:0 18px 45px rgba(122,27,27,.14)
+}
+
+.bond-photo-card img{
+    width:100%;
+    display:block;
+    border-radius:18px
+}
+
+.photo-caption{
+    text-align:center;
+    padding:15px 5px 5px;
+    font-weight:800;
+    color:#9b1c27
+}
+
+.bond-message-card{
+    background:#fff8e7;
+    border:2px solid #e2b32e;
+    border-radius:28px;
+    padding:40px;
+    box-shadow:0 18px 45px rgba(122,27,27,.10)
+}
+
+.bond-message-card h2{
+    font-size:38px;
+    color:#a81725;
+    margin-bottom:20px
+}
+
+.bond-message-card p{
+    font-size:18px;
+    line-height:1.8;
+    margin:12px 0
+}
+
+.highlight{
+    font-weight:800;
+    color:#9b1c27
+}
+
+
+/* ============================= */
+/* MEMORY GALLERY                */
+/* ============================= */
+
+.memory-gallery{
+    width:min(1150px,92%);
+    margin:20px auto 80px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px
+}
+
+.memory-card{
+    background:rgba(255,255,255,.96);
+    padding:15px;
+    border-radius:22px;
+    text-align:center;
+    border:2px solid #e9c85a;
+    box-shadow:0 10px 25px rgba(122,27,27,.12);
+    transition:.3s;
+    overflow:hidden
+}
+
+.memory-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 18px 35px rgba(122,27,27,.20)
+}
+
+
+/* FIXED IMAGE STYLE
+   Shows the COMPLETE PHOTO
+   without cutting faces
+*/
+
+.memory-card img{
+    width:100%;
+    height:250px;
+    object-fit:contain;
+    object-position:center;
+    border-radius:15px;
+    display:block;
+    margin-bottom:12px;
+    background:#fff8ef;
+}
+
+
+/* Memory title */
+
+.memory-card h2{
+    font-size:20px;
+    color:#a81725;
+    margin:8px 0
+}
+
+.memory-card p{
+    font-size:14px;
+    line-height:1.5;
+    color:#6f3030;
+    margin-bottom:8px
+}
+
+
+/* ============================= */
+/* SURPRISE PAGE                 */
+/* ============================= */
+
+.surprise-page{
+    min-height:100vh
+}
+
+.surprise-container{
+    width:min(850px,92%);
+    margin:60px auto;
+    padding:55px 30px;
+    text-align:center;
+    background:rgba(255,255,255,.9);
+    border:2px solid #e2b32e;
+    border-radius:30px;
+    box-shadow:0 20px 60px rgba(122,27,27,.15)
+}
+
+.surprise-container h2{
+    color:#a81725;
+    font-size:30px
+}
+
+.gift-animation{
+    font-size:70px
+}
+
+.big-heart{
+    font-size:80px;
+    animation:heartbeat 1.2s infinite
+}
+
+.surprise-text{
+    font-size:20px;
+    margin:20px
+}
+
+.special-message{
+    margin:30px auto;
+    padding:30px;
+    background:#fff8e7;
+    border-radius:22px;
+    border:1px solid #efd36d
+}
+
+.special-message p{
+    font-size:18px;
+    line-height:1.8;
+    margin:12px 0
+}
+
+.raksha-text{
+    margin-top:28px
+}
+
+.love{
+    font-weight:800;
+    color:#9b1c27;
+    margin:20px
+}
+
+.firework-big{
+    font-size:40px;
+    margin:20px
+}
+
+footer{
+    text-align:center;
+    padding:28px 15px;
+    color:#fff;
+    background:linear-gradient(90deg,#8f1d27,#b51224,#c89000);
+    font-weight:800
+}
+
+@keyframes heartbeat{
+    0%,100%{transform:scale(1)}
+    50%{transform:scale(1.18)}
+}
+
+
+/* ============================= */
+/* TABLET                        */
+/* ============================= */
+
+@media(max-width:900px){
+
+    .navbar{
+        flex-wrap:wrap;
+        justify-content:center
+    }
+
+    .rakhi-card,
+    .bond-layout{
+        grid-template-columns:1fr
+    }
+
+    .memory-gallery{
+        grid-template-columns:repeat(2,1fr)
+    }
+
+    .quick-links{
+        grid-template-columns:1fr
+    }
+
+    .hero{
+        padding-top:45px
+    }
+
+}
+
+
+/* ============================= */
+/* MOBILE                        */
+/* ============================= */
+
+@media(max-width:600px){
+
+    .nav-links a{
+        font-size:13px;
+        padding:7px 8px
+    }
+
+    .music-btn{
+        font-size:13px
+    }
+
+    .memory-gallery{
+        grid-template-columns:1fr
+    }
+
+    .memory-card img{
+        height:260px;
+    }
+
+    .rakhi-card{
+        padding:15px
+    }
+
+    .bond-message-card{
+        padding:25px
+    }
+
+    .page-title{
+        padding-top:55px
+    }
+
+}
+
+
+/* ============================= */
+/* MUSIC AUTOPLAY FALLBACK       */
+/* ============================= */
+
+.music-overlay{
+    position:fixed;
+    inset:0;
+    z-index:20000;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:rgba(80,0,10,.72);
+    backdrop-filter:blur(5px);
+    transition:opacity .35s ease,visibility .35s ease
+}
+
+.music-overlay.hidden{
+    opacity:0;
+    visibility:hidden;
+    pointer-events:none
+}
+
+.music-overlay-card{
+    width:min(90%,390px);
+    padding:32px 24px;
+    text-align:center;
+    border:2px solid #d4af37;
+    border-radius:22px;
+    background:#fff8e7;
+    color:#8f1220;
+    box-shadow:0 15px 45px rgba(0,0,0,.3);
+    font-size:28px
+}
+
+.music-overlay-card strong{
+    display:block;
+    margin:10px 0 8px;
+    font-size:22px
+}
+
+.music-overlay-card span{
+    font-size:15px;
+    color:#5e3b22
+}
+
+
+/* Persistent music shell */
+
+.site-frame-wrap{
+    width:100%;
+    min-height:calc(100vh - 78px);
+    overflow:hidden;
+    background:transparent
+}
+
+.site-frame{
+    display:block;
+    width:100%;
+    height:calc(100vh - 78px);
+    min-height:720px;
+    border:0;
+    background:transparent
+}
+
+.embedded-page{
+    min-height:100%
+}
+
+@media(max-width:700px){
+
+    .site-frame{
+        height:calc(100vh - 70px);
+        min-height:900px
+    }
+
+    .site-frame-wrap{
+        min-height:calc(100vh - 70px)
+    }
+
+}
+/* =========================================
+   QR CODE - SURPRISE PAGE
+   ❤️ RED + GOLD THEME
+   ========================================= */
+
+.qr-section {
+    width: 100%;
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 35px 15px;
+    text-align: center;
+}
+
+.qr-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.qr-title h2 {
+    color: #ffd700;
+    font-size: 30px;
+    margin: 0;
+}
+
+.qr-title {
+    color: #ffd700;
+    font-size: 25px;
+}
+
+.qr-text {
+    color: #ffe9a3;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+
+/* QR CARD */
+
+.qr-card {
+    width: 330px;
+    max-width: 95%;
+    margin: auto;
+    padding: 25px;
+
+    background: linear-gradient(
+        145deg,
+        #fffdf0,
+        #fff1a8
+    );
+
+    border: 4px solid #ffd700;
+    border-radius: 30px;
+
+    box-shadow:
+        0 0 20px rgba(255, 215, 0, 0.5),
+        0 20px 50px rgba(0, 0, 0, 0.35);
+
+    transition: 0.4s;
+}
+
+
+/* QR IMAGE */
+
+.qr-image-box {
+    width: 260px;
+    height: 260px;
+    margin: auto;
+    padding: 10px;
+
+    background: white;
+
+    border: 3px solid #8b0000;
+    border-radius: 18px;
+
+    box-shadow:
+        0 0 20px rgba(255, 215, 0, 0.8);
+}
+
+.qr-image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+
+/* QR TEXT */
+
+.qr-card h3 {
+    color: #8b0000;
+    font-size: 24px;
+    margin-top: 20px;
+}
+
+.qr-card p {
+    color: #650000;
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+.qr-decoration {
+    margin-top: 15px;
+    font-size: 24px;
+    letter-spacing: 5px;
+}
+
+
+/* HOVER EFFECT */
+
+.qr-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 0 35px rgba(255, 215, 0, 0.9),
+        0 25px 55px rgba(0, 0, 0, 0.4);
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .qr-section {
+        padding: 25px 10px;
+    }
+
+    .qr-title h2 {
+        font-size: 22px;
+    }
+
+    .qr-image-box {
+        width: 220px;
+        height: 220px;
+    }
+
+    .qr-card {
+        width: 290px;
+        padding: 20px;
+    }
+}
